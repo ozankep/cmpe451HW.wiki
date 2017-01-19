@@ -1,11 +1,15 @@
 Welcome to the cmpe451HW wiki!
 
 # Project Materials: #
-  * [Themes & Features](Themes & Features)
-  * [User Stories](User Stories)
   * [Requirements](Requirements)
-  * [Use Cases](Use Cases)
-  * [Web Application](Web Application)
+
+  * [Themes & Features ?](Themes & Features)
+  * [User Stories ?](User Stories)
+  * [Use Cases ?](Use Cases)
+  * [Test Cases ?](Test Cases)
+  * [Web Application ?](Web Application)
+  * [Activity Diagram ? ](Activity Diagram)
+
 
 
 # Team Members: #
