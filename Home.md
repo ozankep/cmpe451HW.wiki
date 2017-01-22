@@ -2,8 +2,7 @@ Welcome to the cmpe451HW wiki!
 
 # Project Materials: #
   * [Requirements](Requirements)
-
-  * [Themes & Features ?](Themes & Features)
+  * [Themes & Features](Themes & Features)
   * [User Stories ?](User Stories)
   * [Use Cases ?](Use Cases)
   * [Test Cases ?](Test Cases)
