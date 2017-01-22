@@ -1,3 +1,6 @@
+## Diagram
+![](https://s24.postimg.org/gl7e08m9x/2017_01_22_12_24_28.png)
+
 ## UC #1: Search
 * Actors: All users.
 * Purpose: Searching successfully with tag or keyword.
