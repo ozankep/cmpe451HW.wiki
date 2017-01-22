@@ -1,7 +1,7 @@
 ## 1.Search
 
-* Searching all kind of foods
-* Seeing nutrients information with clicking on a food
+* Searching foods
+* See nutrients information with a click
 
 ## 2.Calculate
 
