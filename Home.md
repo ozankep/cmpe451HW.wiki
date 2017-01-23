@@ -4,11 +4,8 @@ Welcome to the cmpe451HW wiki!
   * [Requirements](Requirements)
   * [Themes & Features](Themes & Features)
   * [User Stories](User Stories)
-  * [Use Cases](Use Case & Diagram)
+  * [Use Cases & Diagram](Use Cases & Diagram)
   * [Test Cases ](Test Cases)
-  * [Web Application ?](Web Application)
-  * [Activity Diagram ? ](Activity Diagram)
-
 
 
 # Team Members: #
