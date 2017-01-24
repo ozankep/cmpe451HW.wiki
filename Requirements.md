@@ -4,8 +4,9 @@
   * 1.1.1. Search
     * 1.1.1.1. The users shall be able to search foods from the database.
     * 1.1.1.2. The users shall be able to click search results to see more information.
-    * 1.1.1.3. The users shall be able to enter amount for selected food with the given unit.
-    * 1.1.1.4. The users shall be able to go back to search page.
+  * 1.1.2. Actions
+    * 1.1.2.1. The users shall be able to enter amount for selected food with the given unit to see nutrients data.
+    * 1.1.2.2. The users shall be able to go back to search page.
  
  * **1.2. SYSTEM REQUIREMENTS**
   * 1.2.1. User Interface
