@@ -23,6 +23,7 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
     * 1.2.1.2. The system shall be able to show the nutrients information for the selected food.
     * 1.2.1.3. The system shall be able to get the quantity and the unit related, from the database for the selected food.
     * 1.2.1.4. The system shall be able to calculate nutrients information according to given amount by the user.
+
  
 # 2. NONFUNCTIONAL REQUIREMENTS
 
