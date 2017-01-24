@@ -12,7 +12,7 @@ Requirements part is divided two main parts. The part of ‘Functional requireme
  * **1.1. USER REQUIREMENTS**
   * 1.1.1. Search
     * 1.1.1.1. The users shall be able to search foods from the database.
-    * 1.1.1.2. The users shall be able to click search results to see more information.
+    * 1.1.1.2. The users shall be able to select one of the search results to see more information.
   * 1.1.2. Actions
     * 1.1.2.1. The users shall be able to enter amount for selected food with the given unit to see nutrients data.
     * 1.1.2.2. The users shall be able to go back to search page.
