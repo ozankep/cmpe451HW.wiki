@@ -1,3 +1,12 @@
+# Summary
+This project is an exploratory learning platform about food industry which gives the users an opportunity for interactive learning. Project is connected to USDA Food Composition Database, to recieve all food informations and nutrient informations related for each food. Users are able to see all information with a simple search. Also users are able to see nutrients information for the different amount user enters.
+
+#Background
+Glossary part consists of keywords that are used very much in ‘Requirements’ part and their explanations. This section is totally for giving prior knowledge about our project.
+
+Requirements part is divided two main parts. The part of ‘Functional requirements’ covers behaviour of system and services the system provides. There are two subtopics in this part: User Requirements, System Requirements. The part of ‘Non-Functional requirements’ consists of information about system properties, constraints and process requirements. 
+
+# Requirements
 # 1. FUNCTIONAL REQUIREMENTS
 
  * **1.1. USER REQUIREMENTS**
@@ -28,6 +37,8 @@
  * 2.4. AVAILABILITY
    * 2.4.1.The users shall be able to enter the system from a smart phone, tablet or pc.
    * 2.4.2 The website should support most recent versions of Google Chrome, Mozilla Firefox, Opera, Internet Explorer, Safari browsers.
+ * 2.5. USABILITY
+   * 2.5.1 The system language shall be English.
 
 
 # GLOSSARY:
